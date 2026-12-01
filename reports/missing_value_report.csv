@@ -1,0 +1,45 @@
+column,dtype,missing_count,missing_percentage,handling_strategy
+AMH(ng/mL),float64,1,0.185,Median imputation inside training pipeline (leak-free)
+Fast food (Y/N),float64,1,0.185,Most-frequent imputation inside training pipeline
+Marraige Status (Yrs),float64,1,0.185,Median imputation inside training pipeline (leak-free)
+Age (yrs),int64,0,0.0,No missing values
+Avg. F size (L) (mm),float64,0,0.0,No missing values
+Avg. F size (R) (mm),float64,0,0.0,No missing values
+BMI,float64,0,0.0,No missing values
+BP _Diastolic (mmHg),int64,0,0.0,No missing values
+BP _Systolic (mmHg),int64,0,0.0,No missing values
+Blood Group,int64,0,0.0,No missing values
+Cycle length(days),int64,0,0.0,No missing values
+Cycle(R/I),int64,0,0.0,No missing values
+Endometrium (mm),float64,0,0.0,No missing values
+FSH(mIU/mL),float64,0,0.0,No missing values
+FSH/LH,float64,0,0.0,No missing values
+Follicle No. (L),int64,0,0.0,No missing values
+Follicle No. (R),int64,0,0.0,No missing values
+Hair loss(Y/N),int64,0,0.0,No missing values
+Hb(g/dl),float64,0,0.0,No missing values
+Height(Cm),float64,0,0.0,No missing values
+Hip(inch),int64,0,0.0,No missing values
+I beta-HCG(mIU/mL),float64,0,0.0,No missing values
+II beta-HCG(mIU/mL),float64,0,0.0,No missing values
+LH(mIU/mL),float64,0,0.0,No missing values
+No. of aborptions,int64,0,0.0,No missing values
+PCOS (Y/N),int64,0,0.0,No missing values
+PRG(ng/mL),float64,0,0.0,No missing values
+PRL(ng/mL),float64,0,0.0,No missing values
+Patient File No.,int64,0,0.0,No missing values
+Pimples(Y/N),int64,0,0.0,No missing values
+Pregnant(Y/N),int64,0,0.0,No missing values
+Pulse rate(bpm),int64,0,0.0,No missing values
+RBS(mg/dl),float64,0,0.0,No missing values
+RR (breaths/min),int64,0,0.0,No missing values
+Reg.Exercise(Y/N),int64,0,0.0,No missing values
+Skin darkening (Y/N),int64,0,0.0,No missing values
+Sl. No,int64,0,0.0,No missing values
+TSH (mIU/L),float64,0,0.0,No missing values
+Vit D3 (ng/mL),float64,0,0.0,No missing values
+Waist(inch),int64,0,0.0,No missing values
+Waist:Hip Ratio,float64,0,0.0,No missing values
+Weight (Kg),float64,0,0.0,No missing values
+Weight gain(Y/N),int64,0,0.0,No missing values
+hair growth(Y/N),int64,0,0.0,No missing values

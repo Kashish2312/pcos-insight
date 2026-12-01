@@ -1,0 +1,45 @@
+column,raw_dtype,cleaned_dtype,semantic_type,non_null_count,unique_values
+Sl. No,int64,int64,Identifier (Excluded from ML),541,541
+Patient File No.,int64,int64,Identifier (Excluded from ML),541,541
+PCOS (Y/N),int64,int64,"Binary Target (0=No, 1=Yes)",541,2
+Age (yrs),int64,int64,Discrete Numeric (Integer),541,29
+Weight (Kg),float64,float64,Continuous Numeric (Float),541,117
+Height(Cm),float64,float64,Continuous Numeric (Float),541,50
+BMI,float64,float64,Continuous Numeric (Float),541,355
+Blood Group,int64,int64,Categorical Code (Workbook-Encoded),541,8
+Pulse rate(bpm),int64,int64,Discrete Numeric (Integer),541,11
+RR (breaths/min),int64,int64,Discrete Numeric (Integer),541,8
+Hb(g/dl),float64,float64,Continuous Numeric (Float),541,46
+Cycle(R/I),int64,int64,Categorical Code (Workbook-Encoded),541,3
+Cycle length(days),int64,int64,Discrete Numeric (Integer),541,12
+Marraige Status (Yrs),float64,float64,Continuous Numeric (Float),540,34
+Pregnant(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+No. of aborptions,int64,int64,Discrete Numeric (Integer),541,6
+I beta-HCG(mIU/mL),float64,float64,Continuous Numeric (Float),541,307
+II beta-HCG(mIU/mL),object,float64,Continuous Numeric (Float),541,202
+FSH(mIU/mL),float64,float64,Continuous Numeric (Float),541,371
+LH(mIU/mL),float64,float64,Continuous Numeric (Float),541,342
+FSH/LH,float64,float64,Continuous Numeric (Float),541,512
+Hip(inch),int64,int64,Discrete Numeric (Integer),541,19
+Waist(inch),int64,int64,Discrete Numeric (Integer),541,23
+Waist:Hip Ratio,float64,float64,Continuous Numeric (Float),541,96
+TSH (mIU/L),float64,float64,Continuous Numeric (Float),541,308
+AMH(ng/mL),object,float64,Continuous Numeric (Float),540,300
+PRL(ng/mL),float64,float64,Continuous Numeric (Float),541,481
+Vit D3 (ng/mL),float64,float64,Continuous Numeric (Float),541,331
+PRG(ng/mL),float64,float64,Continuous Numeric (Float),541,89
+RBS(mg/dl),float64,float64,Continuous Numeric (Float),541,55
+Weight gain(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+hair growth(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+Skin darkening (Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+Hair loss(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+Pimples(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+Fast food (Y/N),float64,float64,"Binary Indicator (0=No, 1=Yes)",540,2
+Reg.Exercise(Y/N),int64,int64,"Binary Indicator (0=No, 1=Yes)",541,2
+BP _Systolic (mmHg),int64,int64,Discrete Numeric (Integer),541,6
+BP _Diastolic (mmHg),int64,int64,Discrete Numeric (Integer),541,5
+Follicle No. (L),int64,int64,Discrete Numeric (Integer),541,21
+Follicle No. (R),int64,int64,Discrete Numeric (Integer),541,20
+Avg. F size (L) (mm),float64,float64,Continuous Numeric (Float),541,31
+Avg. F size (R) (mm),float64,float64,Continuous Numeric (Float),541,32
+Endometrium (mm),float64,float64,Continuous Numeric (Float),541,91

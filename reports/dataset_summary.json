@@ -1,0 +1,38 @@
+{
+  "raw_rows": 541,
+  "raw_columns": 45,
+  "cleaned_rows": 541,
+  "cleaned_columns": 44,
+  "model_feature_count": 41,
+  "identifier_columns_excluded_from_ml": [
+    "Sl. No",
+    "Patient File No."
+  ],
+  "target_column": "PCOS (Y/N)",
+  "target_distribution": {
+    "0": 364,
+    "1": 177
+  },
+  "pcos_positive_count": 177,
+  "pcos_negative_count": 364,
+  "pcos_positive_rate_pct": 32.72,
+  "total_missing_cells_in_cleaned": 3,
+  "columns_with_missing_values": [
+    {
+      "column": "AMH(ng/mL)",
+      "missing_count": 1
+    },
+    {
+      "column": "Fast food (Y/N)",
+      "missing_count": 1
+    },
+    {
+      "column": "Marraige Status (Yrs)",
+      "missing_count": 1
+    }
+  ],
+  "duplicate_rows_removed": 0,
+  "validation_passed": true,
+  "instructions_rules_verified": 20,
+  "leakage_prevention_note": "Remaining missing values are preserved in pcos_cleaned.xlsx and pcos_cleaned.csv so median/mode imputation, one-hot encoding, feature scaling, and SMOTE are fitted strictly inside training folds."
+}

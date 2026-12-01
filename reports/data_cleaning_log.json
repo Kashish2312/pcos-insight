@@ -1,0 +1,73 @@
+[
+  {
+    "step": "load_raw_dataset",
+    "detail": "Loaded 'Full_new' sheet from PCOS_data_without_infertility.xlsx",
+    "rows": 541,
+    "columns": 45,
+    "instructions_count": 20
+  },
+  {
+    "step": "normalize_column_names",
+    "detail": "Standardized whitespace across 5 column headers",
+    "renamed_columns": {
+      " Age (yrs)": "Age (yrs)",
+      "Height(Cm) ": "Height(Cm)",
+      "Pulse rate(bpm) ": "Pulse rate(bpm)",
+      "  I   beta-HCG(mIU/mL)": "I beta-HCG(mIU/mL)",
+      "II    beta-HCG(mIU/mL)": "II beta-HCG(mIU/mL)"
+    }
+  },
+  {
+    "step": "drop_empty_columns",
+    "detail": "Removed 1 stray unnamed/empty column(s)",
+    "dropped_columns": [
+      {
+        "column": "Unnamed: 44",
+        "null_count": 539,
+        "null_percentage": 99.63,
+        "sample_non_null_values": [
+          ".",
+          "7"
+        ],
+        "reason": "Stray/empty unnamed trailing Excel column"
+      }
+    ]
+  },
+  {
+    "step": "duplicate_analysis",
+    "total_rows_inspected": 541,
+    "exact_duplicate_rows": 0,
+    "duplicate_patient_file_no": 0,
+    "duplicate_clinical_feature_rows": 0,
+    "rows_removed": 0,
+    "note": "No exact duplicate patient records or duplicate Patient File No. identifiers were found."
+  },
+  {
+    "step": "malformed_numeric_correction",
+    "unambiguous_corrections": 1,
+    "coerced_to_nan": 1,
+    "fixes": [
+      {
+        "row_index": 123,
+        "column": "II beta-HCG(mIU/mL)",
+        "original_value": "'1.99.'",
+        "cleaned_value": 1.99,
+        "action": "Unambiguously corrected malformed string to 1.99"
+      },
+      {
+        "row_index": 305,
+        "column": "AMH(ng/mL)",
+        "original_value": "'a'",
+        "cleaned_value": null,
+        "action": "Coerced ambiguous non-numeric token to NaN (deferred to CV imputation)"
+      }
+    ]
+  },
+  {
+    "step": "data_validation",
+    "validation_passed": true,
+    "cleaned_rows": 541,
+    "cleaned_columns": 44,
+    "remaining_missing_cells": 3
+  }
+]

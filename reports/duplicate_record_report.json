@@ -1,0 +1,8 @@
+{
+  "total_rows_inspected": 541,
+  "exact_duplicate_rows": 0,
+  "duplicate_patient_file_no": 0,
+  "duplicate_clinical_feature_rows": 0,
+  "rows_removed": 0,
+  "note": "No exact duplicate patient records or duplicate Patient File No. identifiers were found."
+}

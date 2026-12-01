@@ -1,0 +1,7 @@
+Rank,Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Brier Score,CV Mean F1,Selection Score
+1,Support Vector Machine,0.844,0.7568,0.7778,0.7671,0.8889,0.1231,0.751,0.8063
+2,Logistic Regression,0.844,0.7568,0.7778,0.7671,0.8782,0.1292,0.7267,0.8031
+3,Naive Bayes,0.8073,0.6923,0.75,0.72,0.8459,0.155,0.6567,0.7653
+4,Random Forest,0.8257,0.8148,0.6111,0.6984,0.9068,0.1188,0.7505,0.7391
+5,Decision Tree,0.7615,0.6562,0.5833,0.6176,0.7631,0.1852,0.6993,0.6527
+6,K-Nearest Neighbors,0.6789,0.5111,0.6389,0.5679,0.7178,0.2286,0.6546,0.6306

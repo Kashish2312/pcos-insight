@@ -1,0 +1,790 @@
+{
+  "suite": "full",
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "train_samples": 432,
+  "test_samples": 109,
+  "train_positive": 141,
+  "train_negative": 291,
+  "test_positive": 36,
+  "test_negative": 73,
+  "smote_policy": "SMOTE(random_state=42) fitted strictly inside training folds via imbalanced-learn Pipeline; never applied to test data.",
+  "feature_groups": {
+    "all_features": [
+      "Age (yrs)",
+      "Weight (Kg)",
+      "Height(Cm)",
+      "BMI",
+      "Pulse rate(bpm)",
+      "RR (breaths/min)",
+      "Hb(g/dl)",
+      "Cycle length(days)",
+      "Marraige Status (Yrs)",
+      "No. of aborptions",
+      "I beta-HCG(mIU/mL)",
+      "II beta-HCG(mIU/mL)",
+      "FSH(mIU/mL)",
+      "LH(mIU/mL)",
+      "FSH/LH",
+      "Hip(inch)",
+      "Waist(inch)",
+      "Waist:Hip Ratio",
+      "TSH (mIU/L)",
+      "AMH(ng/mL)",
+      "PRL(ng/mL)",
+      "Vit D3 (ng/mL)",
+      "PRG(ng/mL)",
+      "RBS(mg/dl)",
+      "BP _Systolic (mmHg)",
+      "BP _Diastolic (mmHg)",
+      "Follicle No. (L)",
+      "Follicle No. (R)",
+      "Avg. F size (L) (mm)",
+      "Avg. F size (R) (mm)",
+      "Endometrium (mm)",
+      "Pregnant(Y/N)",
+      "Weight gain(Y/N)",
+      "hair growth(Y/N)",
+      "Skin darkening (Y/N)",
+      "Hair loss(Y/N)",
+      "Pimples(Y/N)",
+      "Fast food (Y/N)",
+      "Reg.Exercise(Y/N)",
+      "Blood Group",
+      "Cycle(R/I)"
+    ],
+    "numeric_features": [
+      "Age (yrs)",
+      "Weight (Kg)",
+      "Height(Cm)",
+      "BMI",
+      "Pulse rate(bpm)",
+      "RR (breaths/min)",
+      "Hb(g/dl)",
+      "Cycle length(days)",
+      "Marraige Status (Yrs)",
+      "No. of aborptions",
+      "I beta-HCG(mIU/mL)",
+      "II beta-HCG(mIU/mL)",
+      "FSH(mIU/mL)",
+      "LH(mIU/mL)",
+      "FSH/LH",
+      "Hip(inch)",
+      "Waist(inch)",
+      "Waist:Hip Ratio",
+      "TSH (mIU/L)",
+      "AMH(ng/mL)",
+      "PRL(ng/mL)",
+      "Vit D3 (ng/mL)",
+      "PRG(ng/mL)",
+      "RBS(mg/dl)",
+      "BP _Systolic (mmHg)",
+      "BP _Diastolic (mmHg)",
+      "Follicle No. (L)",
+      "Follicle No. (R)",
+      "Avg. F size (L) (mm)",
+      "Avg. F size (R) (mm)",
+      "Endometrium (mm)"
+    ],
+    "binary_features": [
+      "Pregnant(Y/N)",
+      "Weight gain(Y/N)",
+      "hair growth(Y/N)",
+      "Skin darkening (Y/N)",
+      "Hair loss(Y/N)",
+      "Pimples(Y/N)",
+      "Fast food (Y/N)",
+      "Reg.Exercise(Y/N)"
+    ],
+    "categorical_features": [
+      "Blood Group",
+      "Cycle(R/I)"
+    ]
+  },
+  "selection_criterion": "Best model is selected using a screening-oriented composite score: 0.45 \u00d7 F1-Score + 0.30 \u00d7 ROC-AUC + 0.25 \u00d7 Recall (with F1-Score and ROC-AUC as tie-breakers). Raw accuracy is intentionally NOT used as the primary criterion because the cohort is imbalanced (~32.7% PCOS-positive) and missed screenings (false negatives) are more costly in screening.",
+  "models": {
+    "Logistic Regression": {
+      "metrics": {
+        "accuracy": 0.8990825688073395,
+        "precision": 0.8378378378378378,
+        "recall": 0.8611111111111112,
+        "f1_score": 0.8493150684931506,
+        "roc_auc": 0.9509132420091325,
+        "brier_score": 0.07944889608866373,
+        "cv_mean_f1": 0.8164882786704819,
+        "selection_score": 0.8827435312024353
+      },
+      "best_params": {
+        "classifier__C": "0.1"
+      },
+      "confusion_matrix": [
+        [
+          67,
+          6
+        ],
+        [
+          5,
+          31
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9305555555555556,
+          "recall": 0.9178082191780822,
+          "f1-score": 0.9241379310344827,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.8378378378378378,
+          "recall": 0.8611111111111112,
+          "f1-score": 0.8493150684931506,
+          "support": 36.0
+        },
+        "accuracy": 0.8990825688073395,
+        "macro avg": {
+          "precision": 0.8841966966966968,
+          "recall": 0.8894596651445967,
+          "f1-score": 0.8867264997638167,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.8999331900708047,
+          "recall": 0.8990825688073395,
+          "f1-score": 0.8994257929474372,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0137,
+          0.0137,
+          0.0411,
+          0.0411,
+          0.06849,
+          0.06849,
+          0.08219,
+          0.08219,
+          0.09589,
+          0.09589,
+          0.12329,
+          0.12329,
+          0.21918,
+          0.21918,
+          0.28767,
+          0.28767,
+          0.80822,
+          0.80822,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.02778,
+          0.69444,
+          0.69444,
+          0.77778,
+          0.77778,
+          0.80556,
+          0.80556,
+          0.83333,
+          0.83333,
+          0.86111,
+          0.86111,
+          0.88889,
+          0.88889,
+          0.91667,
+          0.91667,
+          0.94444,
+          0.94444,
+          0.97222,
+          0.97222,
+          1.0,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.01745,
+          0.07222,
+          0.26552,
+          0.62065,
+          0.97341
+        ],
+        "fraction_of_positives": [
+          0.04545,
+          0.0,
+          0.09524,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    "K-Nearest Neighbors": {
+      "metrics": {
+        "accuracy": 0.8073394495412844,
+        "precision": 0.6470588235294118,
+        "recall": 0.9166666666666666,
+        "f1_score": 0.7586206896551724,
+        "roc_auc": 0.9056316590563166,
+        "brier_score": 0.14589194699286442,
+        "cv_mean_f1": 0.7678629785247433,
+        "selection_score": 0.8422354747283892
+      },
+      "best_params": {
+        "classifier__n_neighbors": "15",
+        "classifier__weights": "uniform"
+      },
+      "confusion_matrix": [
+        [
+          55,
+          18
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9482758620689655,
+          "recall": 0.7534246575342466,
+          "f1-score": 0.8396946564885496,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.6470588235294118,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.7586206896551724,
+          "support": 36.0
+        },
+        "accuracy": 0.8073394495412844,
+        "macro avg": {
+          "precision": 0.7976673427991887,
+          "recall": 0.8350456621004566,
+          "f1-score": 0.799157673071861,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.8487913355788377,
+          "recall": 0.8073394495412844,
+          "f1-score": 0.8129179334977095,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0137,
+          0.0411,
+          0.10959,
+          0.12329,
+          0.19178,
+          0.24658,
+          0.35616,
+          0.46575,
+          0.53425,
+          0.65753,
+          0.71233,
+          0.76712,
+          0.87671,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.30556,
+          0.44444,
+          0.55556,
+          0.58333,
+          0.69444,
+          0.69444,
+          0.83333,
+          0.91667,
+          0.91667,
+          0.94444,
+          0.97222,
+          0.97222,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.07949,
+          0.33333,
+          0.49778,
+          0.68116,
+          0.95238
+        ],
+        "fraction_of_positives": [
+          0.03846,
+          0.08333,
+          0.2,
+          0.43478,
+          0.95238
+        ]
+      }
+    },
+    "Support Vector Machine": {
+      "metrics": {
+        "accuracy": 0.8990825688073395,
+        "precision": 0.8205128205128205,
+        "recall": 0.8888888888888888,
+        "f1_score": 0.8533333333333334,
+        "roc_auc": 0.9509132420091325,
+        "brier_score": 0.08242500795342186,
+        "cv_mean_f1": 0.818815691099592,
+        "selection_score": 0.8914961948249619
+      },
+      "best_params": {
+        "classifier__C": "0.5",
+        "classifier__gamma": "scale",
+        "classifier__kernel": "linear"
+      },
+      "confusion_matrix": [
+        [
+          66,
+          7
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9428571428571428,
+          "recall": 0.9041095890410958,
+          "f1-score": 0.9230769230769231,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.8205128205128205,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8533333333333334,
+          "support": 36.0
+        },
+        "accuracy": 0.8990825688073395,
+        "macro avg": {
+          "precision": 0.8816849816849817,
+          "recall": 0.8964992389649924,
+          "f1-score": 0.8882051282051282,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.9024498437342473,
+          "recall": 0.8990825688073395,
+          "f1-score": 0.9000423429781228,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0137,
+          0.0137,
+          0.0274,
+          0.0274,
+          0.05479,
+          0.05479,
+          0.06849,
+          0.06849,
+          0.20548,
+          0.20548,
+          0.26027,
+          0.26027,
+          0.78082,
+          0.78082,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.02778,
+          0.72222,
+          0.72222,
+          0.75,
+          0.75,
+          0.80556,
+          0.80556,
+          0.83333,
+          0.83333,
+          0.88889,
+          0.88889,
+          0.91667,
+          0.91667,
+          0.97222,
+          0.97222,
+          1.0,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.01482,
+          0.07938,
+          0.28363,
+          0.6499,
+          0.97698
+        ],
+        "fraction_of_positives": [
+          0.04545,
+          0.0,
+          0.14286,
+          0.45455,
+          1.0
+        ]
+      }
+    },
+    "Decision Tree": {
+      "metrics": {
+        "accuracy": 0.8715596330275229,
+        "precision": 0.8666666666666667,
+        "recall": 0.7222222222222222,
+        "f1_score": 0.7878787878787878,
+        "roc_auc": 0.9140030441400304,
+        "brier_score": 0.09563834299922187,
+        "cv_mean_f1": 0.7099071834503372,
+        "selection_score": 0.8093019233430192
+      },
+      "best_params": {
+        "classifier__max_depth": "3",
+        "classifier__min_samples_split": "2"
+      },
+      "confusion_matrix": [
+        [
+          69,
+          4
+        ],
+        [
+          10,
+          26
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8734177215189873,
+          "recall": 0.9452054794520548,
+          "f1-score": 0.9078947368421053,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.8666666666666667,
+          "recall": 0.7222222222222222,
+          "f1-score": 0.7878787878787878,
+          "support": 36.0
+        },
+        "accuracy": 0.8715596330275229,
+        "macro avg": {
+          "precision": 0.870042194092827,
+          "recall": 0.8337138508371384,
+          "f1-score": 0.8478867623604466,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.8711880153292301,
+          "recall": 0.8715596330275229,
+          "f1-score": 0.8682564417716517,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0137,
+          0.0137,
+          0.05479,
+          0.19178,
+          0.27397,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.55556,
+          0.63889,
+          0.66667,
+          0.72222,
+          0.86111,
+          0.91667,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.04867,
+          0.33766,
+          0.79668,
+          0.98901
+        ],
+        "fraction_of_positives": [
+          0.05357,
+          0.30435,
+          0.6,
+          1.0
+        ]
+      }
+    },
+    "Random Forest": {
+      "metrics": {
+        "accuracy": 0.908256880733945,
+        "precision": 0.8823529411764706,
+        "recall": 0.8333333333333334,
+        "f1_score": 0.8571428571428571,
+        "roc_auc": 0.9471080669710806,
+        "brier_score": 0.08706714268323497,
+        "cv_mean_f1": 0.8299871045134204,
+        "selection_score": 0.8781800391389433
+      },
+      "best_params": {
+        "classifier__max_depth": "10",
+        "classifier__min_samples_leaf": "3",
+        "classifier__n_estimators": "150"
+      },
+      "confusion_matrix": [
+        [
+          69,
+          4
+        ],
+        [
+          6,
+          30
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.92,
+          "recall": 0.9452054794520548,
+          "f1-score": 0.9324324324324325,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8571428571428571,
+          "support": 36.0
+        },
+        "accuracy": 0.908256880733945,
+        "macro avg": {
+          "precision": 0.9011764705882352,
+          "recall": 0.889269406392694,
+          "f1-score": 0.8947876447876448,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.9075661090124123,
+          "recall": 0.908256880733945,
+          "f1-score": 0.9075661506854166,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0137,
+          0.0137,
+          0.0274,
+          0.0274,
+          0.0411,
+          0.0411,
+          0.05479,
+          0.05479,
+          0.06849,
+          0.06849,
+          0.27397,
+          0.27397,
+          0.57534,
+          0.57534,
+          0.71233,
+          0.71233,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.02778,
+          0.58333,
+          0.58333,
+          0.77778,
+          0.77778,
+          0.80556,
+          0.80556,
+          0.83333,
+          0.83333,
+          0.88889,
+          0.88889,
+          0.91667,
+          0.91667,
+          0.94444,
+          0.94444,
+          0.97222,
+          0.97222,
+          1.0,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.0552,
+          0.13101,
+          0.2742,
+          0.52066,
+          0.81973
+        ],
+        "fraction_of_positives": [
+          0.04545,
+          0.04545,
+          0.04762,
+          0.54545,
+          0.95455
+        ]
+      }
+    },
+    "Naive Bayes": {
+      "metrics": {
+        "accuracy": 0.7981651376146789,
+        "precision": 0.64,
+        "recall": 0.8888888888888888,
+        "f1_score": 0.7441860465116279,
+        "roc_auc": 0.8886986301369862,
+        "brier_score": 0.16748368880348624,
+        "cv_mean_f1": 0.7009782207456625,
+        "selection_score": 0.8237155321935506
+      },
+      "best_params": {
+        "classifier__var_smoothing": "1e-05"
+      },
+      "confusion_matrix": [
+        [
+          55,
+          18
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9322033898305084,
+          "recall": 0.7534246575342466,
+          "f1-score": 0.8333333333333334,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.64,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.7441860465116279,
+          "support": 36.0
+        },
+        "accuracy": 0.7981651376146789,
+        "macro avg": {
+          "precision": 0.7861016949152542,
+          "recall": 0.8211567732115677,
+          "f1-score": 0.7887596899224807,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.8356958482351112,
+          "recall": 0.7981651376146789,
+          "f1-score": 0.8038901927316692,
+          "support": 109.0
+        }
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0137,
+          0.0137,
+          0.0274,
+          0.0274,
+          0.0411,
+          0.0411,
+          0.05479,
+          0.05479,
+          0.06849,
+          0.06849,
+          0.08219,
+          0.08219,
+          0.09589,
+          0.09589,
+          0.13699,
+          0.13699,
+          0.26027,
+          0.26027,
+          0.68493,
+          0.68493,
+          0.9863,
+          0.9863,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.05556,
+          0.08333,
+          0.08333,
+          0.38889,
+          0.38889,
+          0.58333,
+          0.58333,
+          0.69444,
+          0.69444,
+          0.72222,
+          0.72222,
+          0.80556,
+          0.80556,
+          0.83333,
+          0.83333,
+          0.86111,
+          0.86111,
+          0.88889,
+          0.88889,
+          0.91667,
+          0.91667,
+          0.94444,
+          0.94444,
+          0.97222,
+          1.0
+        ]
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          2e-05,
+          0.00301,
+          0.33214,
+          0.99075,
+          1.0
+        ],
+        "fraction_of_positives": [
+          0.09091,
+          0.04545,
+          0.04762,
+          0.54545,
+          0.90909
+        ]
+      }
+    }
+  },
+  "best_model": "Support Vector Machine",
+  "best_model_metrics": {
+    "accuracy": 0.8990825688073395,
+    "precision": 0.8205128205128205,
+    "recall": 0.8888888888888888,
+    "f1_score": 0.8533333333333334,
+    "roc_auc": 0.9509132420091325,
+    "brier_score": 0.08242500795342186,
+    "cv_mean_f1": 0.818815691099592,
+    "selection_score": 0.8914961948249619
+  },
+  "calibration_note": "Because SMOTE balances the training folds to 50/50 while the natural cohort prevalence is ~32.7%, raw predict_proba values may shift upward relative to population prevalence. Brier scores and reliability curves are computed on the unresampled held-out test set so users can interpret scores as relative screening propensity rather than calibrated clinical diagnostic risk."
+}

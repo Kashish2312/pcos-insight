@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+models/*.joblib
+models/*.pkl
+models/*.h5

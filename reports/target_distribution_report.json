@@ -1,0 +1,10 @@
+{
+  "target_column": "PCOS (Y/N)",
+  "total_records": 541,
+  "pcos_positive_count": 177,
+  "pcos_negative_count": 364,
+  "pcos_positive_pct": 32.72,
+  "pcos_negative_pct": 67.28,
+  "imbalance_ratio_neg_to_pos": 2.056,
+  "imbalance_assessment": "Moderately imbalanced (~1:2 positive-to-negative ratio); addressed via stratified splitting, stratified CV, F1/ROC-AUC/Recall selection, and SMOTE strictly inside training folds."
+}
